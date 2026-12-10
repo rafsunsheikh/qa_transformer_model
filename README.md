@@ -78,4 +78,4 @@ To use your own data, point `QA_DATA_PATH` at a JSON list of objects with `quest
 
 ## Licence
 
-No licence has been chosen for this repository yet.
+My code is under the MIT licence (see [LICENSE](LICENSE)). The model classes follow Arjun Sarkar's tutorial, credited above, which states no licence of its own. The dataset is not in this repository and is not covered by this licence.
