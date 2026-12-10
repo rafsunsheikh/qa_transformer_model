@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+model
+model_final_1
+.playwright-mcp/
+.taste-skill/
